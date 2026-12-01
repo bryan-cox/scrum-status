@@ -2,7 +2,7 @@
 
 *Generated from the Obsidian daily worklog using the TaskLedger status-update workflow.*
 
-Coverage: November 26 through December 1. November 26–27 were PTO and November 28–29 were the weekend, so the work entries come from November 30 and December 1. The worklog's latest watermark is December 1 at 8:08 a.m. Eastern; GitHub PR states, checks and Jira statuses were rechecked on December 1 at 9:05 a.m. Eastern.
+Coverage: November 26 through December 1. November 26–27 were PTO and November 28–29 were the weekend, so the work entries come from November 30 and December 1. The worklog's latest watermark is December 1 at 8:08 a.m. Eastern; GitHub PR states, checks and Jira statuses were rechecked on December 1 at 9:28 a.m. Eastern.
 
 ## 🦀 Things I've been working on
 
@@ -28,11 +28,11 @@ Coverage: November 26 through December 1. November 26–27 were PTO and November
 ### Kubernetes 1.37 CAPI provider bumps
 
 - [CNTRLPLANE-4555](https://redhat.atlassian.net/browse/CNTRLPLANE-4555) moved to Release Pending with resolution Done; [CNTRLPLANE-4560](https://redhat.atlassian.net/browse/CNTRLPLANE-4560) closed Done with fix version openshift-5.1.
-- [CNTRLPLANE-4819](https://redhat.atlassian.net/browse/CNTRLPLANE-4819) and [CNTRLPLANE-4822](https://redhat.atlassian.net/browse/CNTRLPLANE-4822) were re-parented under [CNTRLPLANE-5120](https://redhat.atlassian.net/browse/CNTRLPLANE-5120), the 1.38 provider bump, and are unassigned in Code Review. CNTRLPLANE-5120 is New with both linked as sub-tasks.
+- [CNTRLPLANE-4819](https://redhat.atlassian.net/browse/CNTRLPLANE-4819) and [CNTRLPLANE-4822](https://redhat.atlassian.net/browse/CNTRLPLANE-4822) were re-parented under [CNTRLPLANE-5120](https://redhat.atlassian.net/browse/CNTRLPLANE-5120) and are unassigned in Code Review. CNTRLPLANE-5120 is New with both linked as sub-tasks; the 1.38 provider bumps are not in my planned scope.
 
 ### [TRT-3130](https://redhat.atlassian.net/browse/TRT-3130) · Expired Azure service-principal certificate
 
-- Took the ticket and moved it New → In Progress → Review. The expired service-principal certificate still blocks HyperShift AKS CI on 4.23 and 5.1; there is no PR yet.
+- Fixed the expired service-principal certificate and moved the ticket New → In Progress → Review. No PR is linked. The latest AKS runs hit a separate HTTP 404 before Azure authentication, so a clean CI run remains the confirmation step.
 
 ### AKS v1 → ARO HCP v2 test migration
 
@@ -52,8 +52,7 @@ Coverage: November 26 through December 1. November 26–27 were PTO and November
 
 - Get [openshift/release #88782](https://github.com/openshift/release/pull/88782) reviewed and merged to finish the rebasebot periodic for [CNTRLPLANE-3380](https://redhat.atlassian.net/browse/CNTRLPLANE-3380).
 - Get [openshift-eng/ship-help-bot #1457](https://github.com/openshift-eng/ship-help-bot/pull/1457) reviewed and merged.
-- Resolve the expired Azure service-principal certificate for [TRT-3130](https://redhat.atlassian.net/browse/TRT-3130) since it still blocks AKS CI.
 - Continue the AKS v1 to ARO HCP v2 migration in [CNTRLPLANE-5133](https://redhat.atlassian.net/browse/CNTRLPLANE-5133) and [CNTRLPLANE-3982](https://redhat.atlassian.net/browse/CNTRLPLANE-3982).
-- Pick up or assign the Kubernetes 1.38 provider bumps under [CNTRLPLANE-5120](https://redhat.atlassian.net/browse/CNTRLPLANE-5120) and move [OCPBUGS-145181](https://redhat.atlassian.net/browse/OCPBUGS-145181) forward.
+- Move [OCPBUGS-145181](https://redhat.atlassian.net/browse/OCPBUGS-145181) forward.
 
 [Full, detailed status available here](https://github.com/bryan-cox/scrum-status/blob/main/2026-12-01-hypershift-scrum-status.md)
