@@ -22,7 +22,7 @@ Reporting window: 2026-12-01 through 2026-12-03 (America/New_York).
 **PR:** https://github.com/openshift/hypershift/pull/10494
 **PR:** https://github.com/openshift/hypershift/pull/10498
 
-- celebdor merged the four Konflux hotfix PRs (#10497, #10496, #10495 and #10494) on December 2, so the cert_hotfix and CPO hotfix branches now build with the common operator pipeline.
+- The four Konflux hotfix PRs (#10497, #10496, #10495 and #10494) merged on December 2, so the cert_hotfix and CPO hotfix branches now build with the common operator pipeline.
 - The merge bot also merged #10498, which stops Dependabot from proposing Kubernetes and CAPI bumps.
 
 <!-- claim:CNTRLPLANE-5083:merged -->
@@ -32,7 +32,7 @@ Reporting window: 2026-12-01 through 2026-12-03 (America/New_York).
 **JIRA:** CNTRLPLANE-5170
 **PR:** https://github.com/openshift/hypershift/pull/10477
 
-- Addressed jparrill's and Nirshal's review comments and pushed the refreshed API, regenerated artifacts and aggregated-reference changes to openshift/hypershift #10477; the newest revision is 73d95b3a from 8:00 a.m. Eastern today.
+- Addressed the review feedback and pushed the refreshed API, regenerated artifacts and aggregated-reference changes to openshift/hypershift #10477; the newest revision is 73d95b3a from 8:00 a.m. Eastern today.
 - The PR is open with ci/prow/verify and tide still pending.
 
 <!-- claim:CNTRLPLANE-5170:review -->
