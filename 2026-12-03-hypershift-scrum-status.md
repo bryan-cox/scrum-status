@@ -4,6 +4,20 @@ Reporting window: 2026-12-01 through 2026-12-03 (America/New_York).
 
 ## 🦀 Things I've been working on
 
+### RITS · RITS
+
+
+- I'm on RITS.
+
+<!-- claim:RITS:in_progress -->
+
+### metrics-dashboard · Metrics dashboard prototype
+
+
+- I'm also prototyping a metrics dashboard.
+
+<!-- claim:metrics-dashboard:in_progress -->
+
 ### CNTRLPLANE-5168 · Prevent recurring Azure role-assignment leaks in HyperShift AKS e2e
 
 **JIRA:** CNTRLPLANE-5168
@@ -150,6 +164,7 @@ Reporting window: 2026-12-01 through 2026-12-03 (America/New_York).
 
 ## Sources
 
+- file:///Users/brcox/bryan-cox/chief-of-staff/state/scrum/2026-12-03/user-input.md · observed 2026-12-03T09:59:20-05:00
 - https://github.com/openshift/release/pull/89723 · observed 2026-12-03T14:04:23Z
 - https://redhat.atlassian.net/browse/CNTRLPLANE-5168 · observed 2026-12-03T14:04:23Z
 - https://github.com/openshift/hypershift/pull/10497 · observed 2026-12-03T14:04:23Z
