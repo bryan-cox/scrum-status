@@ -137,15 +137,15 @@ Reporting window: 2026-12-01 through 2026-12-03 (America/New_York).
 
 ## ⭐ Things I plan on working on next
 
-- **openshift/hypershift#10477** · Get openshift/hypershift #10477 reviewed and merged; ci/prow/verify and tide are the remaining blockers. <!-- claim:openshift/hypershift#10477:planned -->
+- **openshift/hypershift#10477** · Get openshift/hypershift #10477 reviewed and merged; ci/prow/verify and tide are the remaining blockers.
   <!-- claim:openshift/hypershift#10477:planned -->
-- **openshift/hypershift#10475** · Get ci/prow/images green on openshift/hypershift #10475, then review and merge the Azure performance v2 work with openshift/release #89711. <!-- claim:openshift/hypershift#10475:planned -->
+- **openshift/hypershift#10475** · Get ci/prow/images green on openshift/hypershift #10475, then review and merge the Azure performance v2 work with openshift/release #89711.
   <!-- claim:openshift/hypershift#10475:planned -->
-- **openshift/hypershift#10479** · Finish the AKS v1 to ARO HCP v2 cluster-creation migration and mark #10479, #89734 and #8354 ready for review. <!-- claim:openshift/hypershift#10479:planned -->
+- **openshift/hypershift#10479** · Finish the AKS v1 to ARO HCP v2 cluster-creation migration and mark #10479, #89734 and #8354 ready for review.
   <!-- claim:openshift/hypershift#10479:planned -->
-- **CNTRLPLANE-4101** · Start the contrib extractions now that CNTRLPLANE-4100, CNTRLPLANE-4101 and CNTRLPLANE-4104 have passed readiness. <!-- claim:CNTRLPLANE-4101:planned -->
+- **CNTRLPLANE-4101** · Start the contrib extractions now that CNTRLPLANE-4100, CNTRLPLANE-4101 and CNTRLPLANE-4104 have passed readiness.
   <!-- claim:CNTRLPLANE-4101:planned -->
-- **openshift/release#88782** · Continue the remaining team-owned repo rebasebot work under CNTRLPLANE-3380. <!-- claim:openshift/release#88782:planned -->
+- **openshift/release#88782** · Continue the remaining team-owned repo rebasebot work under CNTRLPLANE-3380.
   <!-- claim:openshift/release#88782:planned -->
 
 ## Sources
