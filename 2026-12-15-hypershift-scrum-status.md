@@ -4,6 +4,13 @@ Reporting window: 2026-12-10 through 2026-12-15 (America/New_York).
 
 ## 🦀 Things I've been working on
 
+### PQC-5.2-current · PQC on OpenShift 5.2
+
+
+- I'm starting PQC on the OpenShift 5.2 release and will continue working on it.
+
+<!-- claim:PQC-5.2-current:in_progress -->
+
 ### openshift/release#90279 · Skip excluded AWS regions and isolate per-region LB inventory failures in ipi-deprovision
 
 **PR:** https://github.com/openshift/release/pull/90279
@@ -94,11 +101,12 @@ Reporting window: 2026-12-10 through 2026-12-15 (America/New_York).
   <!-- claim:OCPBUGS-153530-next:planned -->
 - **CNTRLPLANE-5242-next** · Fix the lint failure on openshift/hypershift #10551, finish the implementation, dev-test it, and mark it ready for review; assign CNTRLPLANE-5242 along the way.
   <!-- claim:CNTRLPLANE-5242-next:planned -->
-- **PQC-5.2** · Keep PQC changes backport-friendly: one concern per commit, the smallest workable diff, new behavior behind feature gates, and the backport target stated in the PR. The 2026-12-14 kickoff notes target Q1 GA on 5.2 and expect PQC to backport to 5.1.
+- **PQC-5.2** · I'm continuing PQC on the OpenShift 5.2 release, keeping each change small, single-concern, and backport-friendly with the backport target stated in the PR. The 2026-12-14 kickoff notes target Q1 GA on 5.2 and expect PQC to backport to 5.1.
   <!-- claim:PQC-5.2:planned -->
 
 ## Sources
 
+- file:///Users/brcox/bryan-cox/chief-of-staff/state/scrum/2026-12-15/user-input.md · observed 2026-12-15T14:22:36Z
 - https://github.com/openshift/release/pull/90279 · observed 2026-12-15T14:13:07Z
 - https://github.com/openshift/hypershift/pull/10323 · observed 2026-12-15T14:13:07Z
 - https://redhat.atlassian.net/browse/OCPBUGS-140851 · observed 2026-12-15T14:13:07Z
